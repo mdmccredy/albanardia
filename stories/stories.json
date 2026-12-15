@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-15",
  "stories": [
   {
    "site": "gov",
@@ -8285,6 +8285,61 @@
    "img": null,
    "link": null,
    "added": "2026-12-14"
+  },
+  {
+   "site": "gov",
+   "slug": "old-mill-water-main-break-boil-water",
+   "date": "2026-12-15",
+   "cat": "Utilities",
+   "title": "Boil your water in Old Mill: a water main broke on Harbor Ave Monday night",
+   "dek": "A boil water advisory covers about 4,200 homes and businesses in Old Mill until at least Thursday morning. About 640 of them have no water at all. Bellingham Middle School is closed today.",
+   "body": [
+    "A 24-inch water main broke under Harbor Ave near Bellingham Middle School at about 9:40 p.m. Monday. Silverbrooks Water & Power crews shut off the flow at 1:15 a.m. About 640 homes and businesses on the blocks around the break have no water. Crews expect to have it back by tonight.",
+    "Water pressure dropped across most of Old Mill, so a boil water advisory is in effect for about 4,200 addresses. Bring tap water to a full rolling boil for one minute and let it cool before you drink it, cook with it, brush your teeth or make ice or baby formula. You can also use bottled water. Showers and laundry are fine, but do not swallow the water. Two rounds of clean samples, taken a day apart, are needed before the advisory can end. The earliest that can happen is Thursday morning. Enter your address on the city website to see if you are covered.",
+    "Free bottled water is available at the Old Mill Community Center from 7 a.m. to 9 p.m. today and Wednesday, one case per household. You do not need ID. If you cannot leave home, call 311 and a crew will bring it to you.",
+    "Harbor Ave is closed around the break and will stay closed through at least Friday. Water froze on nearby streets overnight, and salt trucks are working there now. Please drive slowly and follow the detour signs. SBMetro buses in the area are on detour. SBTrain service is not affected.",
+    "If water got into your home or car, take photos before you clean up and file a damage claim with the City Clerk. The form is on the city website. Call 311 if you see water coming up through a street or sidewalk anywhere in the city."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-15"
+  },
+  {
+   "site": "times",
+   "slug": "old-mill-water-main-break-data-center-fight",
+   "date": "2026-12-15",
+   "cat": "Metro",
+   "title": "A 97-Year-Old Pipe Burst in Old Mill Overnight. By Sunrise It Was Part of the Data Center Fight.",
+   "dek": "About 640 homes and businesses woke up with no water, and thousands more are boiling theirs. The neighborhood was already arguing about who gets to use 1.1 million gallons a day.",
+   "body": [
+    "Water came up through Harbor Ave at about 9:40 p.m. Monday and ran downhill for three and a half hours. By the time Silverbrooks Water & Power shut it off at 1:15 a.m., it had flooded about a dozen basements, frozen several parked cars to the street and closed Bellingham Middle School for today. About 640 homes and businesses have no water. Some 4,200 addresses are under a boil water advisory that will last until at least Thursday morning.",
+    "The 24-inch pipe was laid in 1929. The utility estimates the break spilled about 2 million gallons. Neighbors did the math before dawn. That is close to two days of what the proposed Old Mill data center would use at its summer peak under the plan now on file. Organizers of the petition against the rezoning said Tuesday that a system that cannot get through a cold night should not be promised to a new customer that size.",
+    "The utility said the break has nothing to do with the project, which has not been approved and uses no water. It blamed old cast iron and the first long stretch of hard cold. The developer has also said it could switch to a cooling system that would cut its peak use to about 150,000 gallons a day. The City has asked for that in writing by January 8. Supporters of the project made their own argument overnight: a big new customer, they said, is how an old neighborhood gets new pipes.",
+    "Nobody has agreed to pay for those yet. The utility said 1.4 miles of the same 1929 main run under Harbor Ave, and that replacing it would cost about $11 million. The job is on its long-term list for 2031. It said Tuesday it will look at moving that up. It usually borrows for work that size, and money is not cheap. The Federal Reserve raised its benchmark rate last week for the second time this year, to a range of 4 to 4.25 percent.",
+    "The City is giving out bottled water at the Old Mill Community Center until 9 p.m. today and Wednesday. Last week that room was full of people arguing about water. Written comments on the rezoning are open until January 15."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-15"
+  },
+  {
+   "site": "times",
+   "slug": "editorial-robotaxis-ask-for-terms-not-a-delay",
+   "date": "2026-12-15",
+   "cat": "Editorial",
+   "title": "Don't Ask the State to Stall the Robotaxis. Send It Our Terms Before Anyone Applies.",
+   "dek": "The bus drivers' union wants the council to call for a hold on driverless permits. Silverbrooks would give up its best chance to set conditions.",
+   "body": [
+    "The City Council's Transportation Committee hears from state officials at 4 p.m. today about cars with nobody driving them. An hour earlier, bus and train operators will rally outside City Hall. They want the council to ask the State to hold off on any Silverbrooks permit until SBTransit studies what robotaxis do to bus ridership. The worry is fair. The request is a mistake.",
+    "The City cannot say no. Permits come from the State, and Waymo has not applied for one here. That makes this the moment when the city has the most to gain by being specific. San Diego's council waited until robotaxis were already approved, then passed a resolution in September asking its state for more local control. In Washington, D.C., a bill to allow the cars stalled in committee last month on a 3-3 vote, and nobody got rules at all. Silverbrooks can do better than late or never.",
+    "Here is what the council should send the State. First, proof in snow: a full winter of test results from our streets, made public, before any car runs here empty. Second, trip data shared with SBTransit every month, so the effect on buses is measured and not guessed. Third, a set share of cars that take a wheelchair, on the road from the first day. Fourth, a phone number that reaches a person who can move a stuck car in minutes, and a ban on stopping in bus lanes. Fifth, a per-mile fee that goes to the bus routes most likely to lose riders.",
+    "The union is right that thin routes get cut when riders leave. A study that delays everything does not save those routes. A fee might. And riders who use wheelchairs have told this paper for two weeks about broken ramps and vans that never came. They should not be asked to wait on a study with no end date.",
+    "This city has trusted a train with no driver since the E Line opened in 2012. It did that by writing the rules first. Do it again."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-15",
+   "by": "The Times Editorial Board"
   }
  ]
 }
