@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "stories": [
   {
    "site": "gov",
@@ -8340,6 +8340,93 @@
    "link": null,
    "added": "2026-12-15",
    "by": "The Times Editorial Board"
+  },
+  {
+   "site": "state",
+   "slug": "thompson-county-recount-day-two-margin-38-votes",
+   "date": "2026-12-16",
+   "cat": "Elections",
+   "title": "Recount margin drops to 38 votes with about half the ballots counted",
+   "dek": "After two days of hand counting in Thompson County, the gap in one State House race has gone from 61 votes to 38. Another 74 ballots have been challenged and set aside.",
+   "body": [
+    "The Thompson County Elections Office finished the second day of its hand recount on Tuesday, December 15. Teams have counted about 12,300 of the roughly 23,800 ballots cast in the State House race. The leading candidate's margin is now 38 votes, down from 61 in the certified results.",
+    "These are running totals, not a result. Observers for the two candidates have challenged 74 ballots so far. Most are ballots where a voter marked an oval lightly, or marked two and crossed one out. Challenged ballots are not in the running total until the county board of elections rules on them. The board reviewed 41 on Monday and Tuesday evenings and will take up the rest at 6 p.m. today. The review is open to the public and is shown on the live video stream.",
+    "Most changes so far come from marks the scanners could not read. State law tells election workers to count a vote when the voter's choice is clear, even if the oval is not filled in. Both candidates have gained votes this way.",
+    "Counting starts again at 9 a.m. today and is expected to finish on Friday, December 18. The State Board of Elections will meet at 10 a.m. on Tuesday, December 22, to certify the recount. If the count runs late, the board will post a new meeting date. The new State House is sworn in on January 12."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-16"
+  },
+  {
+   "site": "times",
+   "slug": "council-robotaxi-briefing-no-snow-test",
+   "date": "2026-12-16",
+   "cat": "City Hall",
+   "title": "The State Has No Snow Test for Driverless Cars. It Told the City Council So to Its Face.",
+   "dek": "State officials said companies certify their own cars for winter. About 300 transit workers rallied outside, wheelchair users filled the front rows, and the committee left with homework instead of a position.",
+   "body": [
+    "The most common question in the city's 650 emails about driverless cars was how the State knows one can handle snow. On Tuesday the Council's Transportation Committee got its answer. There is no separate snow test. An official from the State Department of Motor Vehicles said a company has to describe the conditions its cars can drive in, certify that they are safe in them, and pull them off the road when the weather is worse. \"So they grade their own homework,\" one committee member said. The room was loud for a while after that.",
+    "The second number of the night was 49. That is the percentage of miles Waymo's cars drove in California in September with no passenger inside, according to figures the company filed with regulators there. The total was about 6.5 million empty miles in a month, spent driving to pickups or getting into position. The bus and train operators' union put the figure on signs at its 3 p.m. rally, which drew about 300 people. Waymo has said that running one central fleet cuts empty miles compared with regular ride-hail, and that it expects the share of miles with riders to go up.",
+    "Inside, 67 people signed up for 40 speaking slots. Riders who use wheelchairs took most of the first two rows. One told the committee she had been late to work three times this month because of broken bus ramps, and asked why nobody had held a rally about that. An SBTransit official said the agency has not studied what driverless cars would do to ridership and has no money set aside to do it.",
+    "The committee took no vote, and it could not have stopped the cars if it had. Permits come from the State, and Waymo has not applied for one in Silverbrooks. Its test cars still have drivers. The chair asked staff to draft a letter to the State with the conditions the city would want, including public winter test results, wheelchair access and limits on empty cars downtown. The union wanted a request for a hold on permits. Two of the five members said they would try to add one. The draft comes back on Tuesday, January 19."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-16"
+  },
+  {
+   "site": "times",
+   "slug": "brennan-fix-the-1929-water-main-now",
+   "date": "2026-12-16",
+   "cat": "Column",
+   "title": "Three Dollars a Year Fixes the Harbor Ave Pipe. Stop Waiting for a Data Center to Buy It.",
+   "dek": "The main that flooded Old Mill is 97 years old and is not due to be replaced until 2031. That is a choice, and a cheap one to change.",
+   "body": [
+    "My grandfather had a rule about the furnace. You can pay for it in July or you can pay for it in January, and January costs double. Silverbrooks Water & Power has been planning to pay for the Harbor Ave water main in 2031. Monday night it got the January bill.",
+    "Here is the arithmetic. Replacing the 1.4 miles of 1929 pipe costs about $11 million. Borrow that over 30 years at 4.5 percent and the payment is around $675,000 a year. Spread it across a quarter million or so water accounts and you get less than $3 a year each. I have paid more than that for a bagel. Against it, set 2 million gallons in the street, a dozen flooded basements, a closed middle school, pallets of bottled water, overtime for the crews and every damage claim now headed to the City Clerk. Restaurants on the avenue lost two days in the middle of December. Nobody sends them a check for that.",
+    "Some people who want the data center say a big new customer is how an old neighborhood gets new pipes. I have nothing against the project. I have plenty against that argument. The company has offered to pay for the grid work its own buildings need. It has not offered to buy Old Mill a water main, and if the rezoning fails, the pipe is still 97. The other side is no better. Voting the thing down does not fix an inch of iron.",
+    "The utility will say Harbor Ave is not the only old pipe, and that moving one job up moves another one back. Fair. So publish the list. Show us every main laid before 1940, what it would cost and when it is scheduled, and let people see how many Monday nights are on it. Then raise the rate a few dollars, say out loud what it is for, and start digging on Harbor Ave when the ground thaws."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-16",
+   "by": "Walt Brennan, Main Street Money"
+  },
+  {
+   "site": "uninews",
+   "slug": "ua-silverbrooks-nursing-graduate-loan-cap",
+   "date": "2026-12-16",
+   "cat": "Money",
+   "title": "UA Silverbrooks Will Hold Graduate Nursing Students to the Lower Federal Loan Limit. They Say a Court Gave It a Choice.",
+   "dek": "The gap is $29,500 a year. The university says it will not lend against a lawsuit that could still go the other way. More than 200 students have signed a letter asking it to change its mind.",
+   "body": [
+    "Graduate nursing students at UA Silverbrooks learned Monday how much they can borrow from the federal government next semester, and many of them are doing math in the middle of finals. The financial aid office said new graduate nursing students will stay at the standard graduate limit of $20,500 a year. Students in programs the government counts as professional, such as law and medicine, can borrow up to $50,000.",
+    "The limits are part of the federal law that ended new Grad PLUS loans on July 1. Grad PLUS used to let students borrow up to the full cost of a program. Which degrees count as professional is still in court. In June a federal judge blocked parts of a narrow definition that left out fields such as nursing, in a case brought by groups that include nurse practitioners and physician assistants. The case is not finished.",
+    "The university says that is the problem. An aid official said federal guidance lets schools keep the lower limit while the case is open, and that no one can tell students what happens to a larger loan if the government wins. Students who were enrolled and borrowing before July 1 can keep the old rules for up to three years, so the limit falls on the class that started this fall. There are about 140 of them.",
+    "A letter with more than 200 signatures asks the university to use the higher limit now, as the court order allows, or to cover the gap itself. The nurse practitioner track costs about $38,000 a year with living expenses. Students say the rest is coming from private lenders, often with a parent as co-signer. The aid office will hold two drop-in sessions on January 7 and 8, before spring bills are due on January 15. Hospitals around the city, the letter points out, say they cannot find enough nurses."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-16"
+  },
+  {
+   "site": "uninews",
+   "slug": "faculty-view-graduate-loan-caps-are-overdue",
+   "date": "2026-12-16",
+   "cat": "Opinion",
+   "title": "Faculty View: The Loan Caps Hurt. They Are Also the First Thing in 20 Years to Make Us Look at Our Prices.",
+   "dek": "For two decades graduate programs could charge what they liked because Washington would lend it. Ending that was right, even if the list of who gets the higher limit is a mess.",
+   "body": [
+    "I teach economics, and I have sat on two committees that set graduate tuition. Here is what I never heard in either one: \"Can students afford this?\" Nobody was being cruel. The question just had no weight. Since 2006, a graduate student could borrow the full price of a program from the federal government, whatever the price was. We set the number and Washington lent it.",
+    "That ended in July. Most graduate students can now borrow $20,500 a year and $100,000 in all. I know what that does to a student who is halfway to a plan, and I do not wave it away. But look at what has happened in meetings since. Programs that raised tuition every year of my career are asking whether a two-year master's could be done in 15 months. Somebody finally asked what we spend the money on.",
+    "The best argument against me is nursing. A limit that treats a nurse practitioner like a master's student in my department makes no sense, and the fight over that list belongs in court and in Congress. Fix the list. Raise the limit for degrees that lead to licensed jobs with a clear paycheck. Those are repairs to the rule, and none of them requires going back to a blank check.",
+    "Others will say students will simply go to private lenders, who charge more and forgive nothing. Some will, and that is a real cost. It is also why the next move is ours. If a program is worth $38,000 a year, a university should be willing to put its own money behind the part a student cannot borrow. If we will not take that bet, we should stop asking 23-year-olds to."
+   ],
+   "img": null,
+   "link": null,
+   "added": "2026-12-16",
+   "by": "A professor of economics at Aldense University"
   }
  ]
 }
