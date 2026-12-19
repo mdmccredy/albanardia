@@ -151,7 +151,8 @@ const ALERTS=[["r","SBTrain","A Line","Weekend single-tracking between Linnea Av
 const al=a=>`<div class="alert ${a[0]}"><span class="tag">${a[1]}</span><b>${a[2]}</b> · ${a[3]}</div>`;
 document.getElementById('homealerts').innerHTML=ALERTS.slice(0,3).map(al).join('');
 document.getElementById('talerts').innerHTML=ALERTS.map(al).join('');
-const NEWS=[["Dec 17, 2026", "Boil water advisory ends for most of Old Mill, but about 900 addresses near the break must keep boiling", "Utilities", "old-mill-boil-water-ends-for-most-900-remain"],
+const NEWS=[["Dec 19, 2026", "Boil water advisory is over for all of Old Mill. Harbor Ave stays closed through New Year's.", "Utilities", "boil-water-advisory-ends-old-mill-harbor-ave"],
+["Dec 17, 2026", "Boil water advisory ends for most of Old Mill, but about 900 addresses near the break must keep boiling", "Utilities", "old-mill-boil-water-ends-for-most-900-remain"],
 ["Dec 15, 2026", "Boil your water in Old Mill: a water main broke on Harbor Ave Monday night", "Utilities", "old-mill-water-main-break-boil-water"],
 ["Dec 13, 2026", "Self-driving car briefing on Tuesday: bigger room, speaker sign-up and the questions we will ask", "Streets", "self-driving-briefing-moves-to-chamber"],
 ["Dec 11, 2026", "Old Mill data center: both meeting recordings are online, and the applicant has until January 8 to submit its cooling change", "Council", "old-mill-recordings-posted-cooling-plan-jan-8"],
