@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "stories": [
   {
    "site": "gov",
@@ -8771,6 +8771,111 @@
    ],
    "img": null,
    "link": null,
+   "added": "2026-12-20"
+  },
+  {
+   "site": "times",
+   "slug": "plate-camera-vote-three-choices-tuesday",
+   "date": "2026-12-20",
+   "cat": "City Hall",
+   "title": "One Memo, 208,000 Searches and Three Ways Out: The Plate Camera Vote Is Tuesday",
+   "dek": "The Council can renew 85 cameras for three years as written, cut the deal to one year with new limits, or let the cameras go dark on January 1. A week ago nobody had asked.",
+   "body": [
+    "Ten days ago, a $765,000 contract for license plate cameras was item 31 on a consent calendar. On Tuesday it will be the main event of the City Council's last meeting of the year. The meeting starts at 5 p.m. Speaker sign-up opens at 4:15 p.m. in the lobby.",
+    "The facts have moved fast. On Wednesday, the Times reported that police departments outside Silverbrooks searched the city's plate data about 208,000 times from January through November. Local officers searched it about 41,000 times. On Friday afternoon, the police chief signed an order that ends access for departments outside Albanardia, cuts how long records are kept from 30 days to 14, and requires a case or incident number on every local search.",
+    "That leaves the Council with three real choices. The first is the staff proposal: three years with Flock Safety at $765,000, with the chief's order as the only new limit. Police and the officers' union back it. They point to 312 stolen cars recovered this year with help from shared plate data, and say 14 days is already short for some cases.",
+    "The second is a shorter, tighter deal. The council member who pulled the item off the consent calendar wants the chief's limits written into the contract, plus an audit the public can read. The Times Editorial Board argued this morning for one year, about $255,000, with seven-day storage and a public audit every quarter. A one-year term would need an amendment on the floor and four of seven votes.",
+    "The third is to vote no or delay. The current contract ends December 31, so the cameras would stop recording on January 1. Civil liberties groups and Teresa Vance, in this paper, have argued for that. Some of the people who agree with them about privacy do not want to lose the cameras for a month to make the point.",
+    "By Friday, the City Clerk had more than 300 written comments on the item, up from fewer than ten a week earlier. The Clerk expects the lobby to fill, and the Council Chamber's overflow room will be open. The meeting will be streamed on the city's website."
+   ],
+   "img": null,
+   "link": "media/times/#front",
+   "added": "2026-12-20"
+  },
+  {
+   "site": "times",
+   "slug": "albexpress-extra-train-december-23",
+   "date": "2026-12-20",
+   "cat": "Transit",
+   "title": "Every Train Out Wednesday Sold Out. NETA Found One More, and Riders Want to Know Why It Took a Week.",
+   "dek": "A late-evening extra to Albanardia City goes on sale Monday morning, with standing room on the short run. SBTransit, meanwhile, switches to holiday schedules on Thursday and Friday.",
+   "body": [
+    "NETA will run one extra ALBExpress train out of Silverbrooks on Wednesday, December 23, the day every scheduled departure sold out. The train leaves Central Station at 9:40 p.m. for Albanardia City and goes on sale at 8 a.m. Monday. NETA is borrowing four coaches from a freight railroad's passenger pool and pulling a crew from its maintenance roster to run it.",
+    "For the first time, NETA will also sell standing room on Wednesday's Albanardia City trains, about 40 places per train at a lower fare. The ride is about 50 minutes. The agency said it would not sell standing room on longer runs.",
+    "The extra train came a day after The Commute asked in Saturday's paper why NETA was bragging about a sellout. Riders who wrote to the agency had the same question. A NETA spokesperson said the coaches only became available on Friday, and that the agency has asked the Legislature for money to lease cars for both holiday weeks next year. It did not say how much.",
+    "Closer to home, SBTransit runs a Saturday schedule on Thursday, December 24, with last trains about an hour earlier than usual. Friday, December 25, runs on a Sunday schedule. The D Line to SBX keeps its longer trains through January 4. SBMetro buses that use Harbor Ave in Old Mill stay on a detour through New Year's while crews finish work on the broken water main."
+   ],
+   "img": null,
+   "link": "media/times/#metro",
+   "added": "2026-12-20"
+  },
+  {
+   "site": "times",
+   "slug": "last-eight-hour-sunday-gate-samolette",
+   "date": "2026-12-20",
+   "cat": "The Port",
+   "title": "Today Is the Last Eight-Hour Sunday at Samolette. The Union Filed Its Grievance. The Truckers Still Want Noon Moved.",
+   "dek": "The four-hour Sunday gate starts next week and runs through February. Both sides are already arguing about March.",
+   "body": [
+    "The Samolette terminal gates open at 7 a.m. today for the last full Sunday shift of the winter. Starting next Sunday, December 27, the Port of Silverbrooks will run the Sunday gate from 8 a.m. to noon through February 28.",
+    "The union that represents crane and yard workers filed its grievance on Thursday. It says the port agreed in writing this fall to keep Sunday staffing in place until the winter counts were in, and broke that promise when it cut the shift. The port says the agreement covered staffing levels, not hours, and that it will answer the grievance on the contract's schedule. The first step is a meeting in January. Casual workers have lost shifts since mid-November, and the Sunday shift pays the most.",
+    "The trucking companies that asked for a shorter gate are mostly satisfied, with one complaint. Drivers coming back from inland runs on Sunday morning say noon is too early, and two trucking groups asked the port again this week for 9 a.m. to 1 p.m. The port said it will keep 8 to noon for now, because more than two thirds of recent Sunday trucks came through before noon.",
+    "The port will look at the Sunday gate again after the February count, in early March. December figures are due in early January. Shippers expect another soft month after retailers brought in holiday stock early to get ahead of higher import costs."
+   ],
+   "img": null,
+   "link": "media/times/#business",
+   "added": "2026-12-20"
+  },
+  {
+   "site": "times",
+   "slug": "voyageurs-hit-hearing-monday-tie-for-first",
+   "date": "2026-12-20",
+   "cat": "Hockey",
+   "title": "The Voyageurs Are Tied for First. Monday's Hearing Decides Who Plays Defense When They Get Back.",
+   "dek": "The league reviews Saturday's hit along the boards. A suspension of more than one game would keep a top-four defenseman out of the December 27 home game and into the new year.",
+   "body": [
+    "The Voyageurs earned the best Christmas they have had in three seasons on Saturday night. They tied the division rival 3-3 with 58 seconds left, won 4-3 in overtime, and left the building tied for first place. The rival holds the tiebreaker for now on regulation wins.",
+    "Now they wait on a phone call. The league's player safety department holds a hearing Monday on the third-period hit that drew a Voyageurs defenseman a five-minute major and a game misconduct. The rival forward who took the hit left the game and did not return. His team has not said how badly he was hurt.",
+    "The two coaches saw two different hits. The Voyageurs head coach called it shoulder to chest and said the forward turned at the last second. The rival's coach called it late and high. The league can suspend a player for up to five games after a phone hearing. Anything more requires an in-person hearing, and the league has not asked for one.",
+    "The math is simple. The league is off until December 26. A one-game ban costs the Voyageurs only the home game on Sunday, December 27, at 5 p.m. at AmEx Garden. A longer one runs into the new year and the start of a three-game road trip. The team called up a defenseman from its farm club on Sunday morning, just in case.",
+    "Silverbrooks is 5-3 in its last eight games and 3-0 since it spent a week practicing the last ten minutes of games. Elliot Square station on the SBTrain is the closest stop to AmEx Garden, and extra trains run after the game."
+   ],
+   "img": null,
+   "link": "media/times/#sports",
+   "added": "2026-12-20"
+  },
+  {
+   "site": "times",
+   "slug": "lantern-night-closes-resale-cap",
+   "date": "2026-12-20",
+   "cat": "Holidays",
+   "title": "Lantern Night Closes Tonight After Selling Out Every Weekend. Resale Tickets Hit $90, and the Garden Says Never Again.",
+   "dek": "Timed entries that cost $18 at the gate were listed for five times that on resale sites. Next year the Lantern Garden plans names on tickets and a cap on resale prices.",
+   "body": [
+    "Lantern Night in the Lantern Garden ends its run tonight. Every weekend entry this season sold out, and so did most weeknights in the last two weeks. The garden says about 118,000 people walked through, its biggest year.",
+    "Not everyone paid the gate price. Timed weekend entries cost $18 for adults. On resale sites, tickets for this weekend were listed for $60 to $90 each, and the garden says it turned away more than 200 people at the gate with tickets that had already been scanned. Some had paid strangers for screenshots.",
+    "The garden plans to change how it sells tickets next year. Weekend entries will carry the buyer's name, resale will go through the garden's own site, and resale prices will be capped at face value plus a small fee. Ticket resale companies have fought caps like that in several states, saying they hurt buyers who need to sell. The garden says its buyers got hurt this year without one.",
+    "If you missed it, you are not out of free light. The holiday market and rink in Elliot Square stay open daily through the new year. Monday, December 21, is the winter solstice, the longest night of the year, and the first day of winter break for Silverbrooks schools. Sunset is at about 4:40 p.m."
+   ],
+   "img": null,
+   "link": "media/times/#arts",
+   "added": "2026-12-20"
+  },
+  {
+   "site": "times",
+   "slug": "last-frostbite-before-christmas-best-five-compromise",
+   "date": "2026-12-20",
+   "cat": "Frostbite",
+   "title": "One Last Race Before Christmas Today. On Shore, a Best-Five Compromise Is Hunting for Two Votes.",
+   "dek": "The breakwater fleet sails day seven at 11 a.m. Ten winter series open in January, and the circuit's club trophy vote on January 16 is closer than it looked a week ago.",
+   "body": [
+    "The breakwater frostbite fleet sails its seventh Sunday today, the last before Christmas. The first warning signal is at 11 a.m. The forecast calls for a north wind of 8 to 14 knots, air in the low 30s and water near 45 degrees. Drysuits or wetsuits are required, and race officers say they will not start in gusts over 20.",
+    "Then the harbor takes two weeks off before winter racing gets bigger. At least ten club series open between January 9 and January 17, from the Capital series in Albanardia City to the Polar Bear series at Silverbrooks Yacht Club and the Larssen Winter Series for Bauers and JR500s. Silverbrooks Yacht Club has already capped its J/70 fleet at 20.",
+    "The bigger fight is on land. The circuit's member clubs vote January 16 on how to score next year's club team trophy. Ten clubs now back counting each club's best three boats at each event. A change needs nine of 13 votes. The two biggest clubs, Albanardia City and Silverbrooks, first wanted two separate trophies. This week they switched to a best-five plan, which would reward clubs that send bigger teams, and say they need only two clubs to come over.",
+    "Smaller clubs are not convinced. Several have said privately that they cannot fill five boats at an away event in May. The circuit says amendments are allowed from the floor, so the plan that wins in January may not be either one on paper today."
+   ],
+   "img": null,
+   "link": "media/times/#water",
    "added": "2026-12-20"
   }
  ]
