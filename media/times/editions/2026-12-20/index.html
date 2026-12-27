@@ -1,0 +1,520 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;-webkit-text-size-adjust:100%}img{max-width:100%}</style></head><body>
+<title>The Silverbrooks Times · Sunday, December 20, 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;600;800&display=swap">
+<style>
+/* Layout: a broadsheet front page. Masthead, folio line, a 6-column grid that collapses to one column on phones. */
+:root{
+  --paper:#fbfaf7; --ink:#141414; --ink2:#3d3d3d; --rule:#1a1a1a; --hair:#c9c6bf; --muted:#6c6a66; --kicker:#8a1c1c; --wash:#efede7;
+  --mast-filter:none;
+  --display:"Libre Caslon Display","Libre Caslon Text",Georgia,"Times New Roman",serif;
+  --body:"Libre Caslon Text",Georgia,"Times New Roman",serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#151514;--ink:#ecebe7;--ink2:#c9c7c1;--rule:#e2e0da;--hair:#3b3a37;--muted:#9a978f;--kicker:#e08a7d;--wash:#1f1f1d;--mast-filter:invert(1);color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#151514;--ink:#ecebe7;--ink2:#c9c7c1;--rule:#e2e0da;--hair:#3b3a37;--muted:#9a978f;--kicker:#e08a7d;--wash:#1f1f1d;--mast-filter:invert(1);color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+.page{max-width:1180px;margin:0 auto}
+a{color:inherit}
+.ear{display:flex;justify-content:space-between;gap:16px;font-family:var(--sans);font-size:11px;color:var(--muted);align-items:flex-end}
+.ear b{color:var(--ink);font-weight:600}
+.ear .box{border:1px solid var(--hair);padding:6px 10px;max-width:220px;line-height:1.35}
+.mast{display:block;width:100%;max-width:900px;height:auto;margin:14px auto 10px;filter:var(--mast-filter)}
+.folio{border-top:3px double var(--rule);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;
+  font-family:var(--sans);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:6px 0;font-variant-numeric:tabular-nums}
+.index{display:flex;flex-wrap:wrap;gap:4px 18px;font-family:var(--sans);font-size:12px;padding:8px 0;border-bottom:1px solid var(--hair);color:var(--ink2)}
+.index a{text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}.index a b{font-weight:800;color:var(--ink)}
+.index a:hover,.index a.on{border-bottom-color:var(--kicker);color:var(--ink)}
+.index a:focus-visible,.pager a:focus-visible{outline:2px solid var(--kicker);outline-offset:2px}
+.pg[hidden]{display:none}
+.sechead{display:flex;align-items:baseline;gap:14px;border-bottom:3px double var(--rule);padding:14px 0 8px;margin-bottom:16px}
+.sechead .L{font-family:var(--display);font-size:56px;line-height:.9}
+.sechead h2{font-size:30px}
+.sechead span:last-child{font-family:var(--sans);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:auto}
+.pager{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:28px;font-family:var(--sans);font-size:13px}
+.pager a{text-decoration:none;border:1px solid var(--rule);padding:8px 14px;font-weight:600}
+.pager a:hover{background:var(--wash)}
+.pager span{color:var(--muted)}
+table.tt{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:12.5px;font-variant-numeric:tabular-nums;margin:8px 0 12px}
+.tt th{text-align:left;font-weight:800;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;border-bottom:1.5px solid var(--rule);padding:5px 6px 5px 0}
+.tt td{border-bottom:1px dotted var(--hair);padding:5px 6px 5px 0;vertical-align:top}
+.tt td.n{text-align:right}
+.tblwrap{overflow-x:auto}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g3>.col{padding:0 18px}
+.g2{display:grid;grid-template-columns:2fr 1fr}
+.pq{font-family:var(--display);font-size:24px;line-height:1.2;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin:12px 0;text-wrap:balance}
+.adbox{border:1px solid var(--rule);background:#fff;color:#141414;margin-top:16px}
+.adbox .tag{font-family:var(--sans);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#6c6a66;padding:4px 8px;border-bottom:1px solid #d9d6cf;background:#fbfaf7}
+.adbox .in{padding:14px;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;font-family:var(--sans)}
+.adbox .in img{max-width:100%;height:auto}
+.adbox .in b{font-size:15px}
+.adbox .in small{font-size:11px;color:#6c6a66}
+.score{display:flex;justify-content:space-between;font-family:var(--sans);font-size:13px;padding:4px 0;border-bottom:1px dotted var(--hair);font-variant-numeric:tabular-nums}
+.score b{font-weight:800}
+@media (max-width:860px){.g3,.g2{grid-template-columns:minmax(0,1fr)}.g3>.col,.g2>.col{border-left:0;padding:0;border-top:1px solid var(--hair);padding-top:16px;margin-top:16px}.g3>.col:first-child,.g2>.col:first-child{border-top:0;margin-top:0;padding-top:0}.sechead .L{font-size:40px}.sechead span:last-child{display:none}}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:18px}
+.col{padding:0 18px;border-left:1px solid var(--hair);min-width:0}
+.col:first-child{border-left:0;padding-left:0}.col:last-child{padding-right:0}
+.lead{grid-column:span 4}.side{grid-column:span 2}
+.kicker{font-family:var(--sans);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--kicker);margin:0 0 6px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.08}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.01em}
+h2{font-size:26px}
+h3{font-size:20px;line-height:1.15}
+.deck{font-family:var(--body);font-style:italic;font-size:18px;color:var(--ink2);margin:10px 0 12px;text-wrap:balance}
+.by{font-family:var(--sans);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.cols2{columns:2 260px;column-gap:28px;column-rule:1px solid var(--hair)}
+.cols2 p,.story p{margin:0 0 .8em;hyphens:auto}
+.cols2 p:first-child::first-letter{font-family:var(--display);float:left;font-size:3.6em;line-height:.82;padding:4px 6px 0 0}
+.story{padding:14px 0;border-top:1px solid var(--hair)}
+.story:first-child{border-top:0;padding-top:0}
+.story p{font-size:15px}
+.jump{font-family:var(--sans);font-size:11px;color:var(--muted);font-style:normal}
+figure{margin:0 0 14px}
+figcaption{font-family:var(--sans);font-size:11.5px;color:var(--muted);line-height:1.4;margin-top:6px}
+.diagram{background:var(--wash);border:1px solid var(--hair);overflow-x:auto}
+.diagram svg{display:block;width:100%;height:auto;min-width:420px}
+.d-road{fill:none;stroke:var(--ink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.d-road2{fill:none;stroke:var(--paper);stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round}
+.d-txt{font-family:var(--sans);font-size:11px;fill:var(--ink)}
+.d-small{font-family:var(--sans);font-size:9.5px;fill:var(--muted)}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px double var(--rule);margin-top:26px;padding-top:16px}
+.row .col{padding:0 18px}
+.facts{list-style:none;padding:0;margin:10px 0 0;font-family:var(--sans);font-size:12.5px}
+.facts li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted var(--hair);padding:5px 0;font-variant-numeric:tabular-nums}
+.facts li b{font-weight:600}
+.wx{border:1px solid var(--rule);padding:12px;margin-top:4px}
+.wx .t{font-family:var(--display);font-size:44px;line-height:1}
+.wx p{font-size:14px;margin:6px 0 0}
+.ad{border:1px solid var(--rule);margin-top:16px;padding:0;overflow:hidden;background:#fff;color:#141414}
+.ad .tag{font-family:var(--sans);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#6c6a66;padding:4px 8px;border-bottom:1px solid #d9d6cf;background:#fbfaf7}
+.ad-k{position:relative;background:#1e6b4f;display:grid;grid-template-columns:1fr 1.1fr}
+.ad-k .l{padding:14px;color:#fff;display:flex;flex-direction:column;gap:8px;justify-content:center}
+.ad-k .l img{width:100%;max-width:200px;filter:brightness(0) invert(1)}
+.ad-k .l b{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.05}
+.ad-k .l span{font-family:var(--sans);font-size:11px;opacity:.85}
+.ad-k .r{background:url(../../img/kwaani_welcome.png) 82% 50%/auto 120% no-repeat;min-height:150px}
+.ad-l{padding:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}
+.ad-l .logo{width:150px;max-width:100%}
+.ad-l b{display:block;font-family:var(--sans);font-weight:800;font-size:17px;line-height:1.15;margin-top:8px}
+.ad-l b i{font-style:normal;color:#c8102e}
+.ad-l .boats{display:flex;align-items:flex-end;gap:2px}
+.ad-l .boats img{height:96px;width:auto}
+.ad-l small{font-family:var(--sans);font-size:10.5px;color:#6c6a66;grid-column:1/-1}
+.arts{display:flex;gap:12px;align-items:flex-start}
+.arts img{width:72px;height:72px;flex:none}
+.brief{border-top:1px solid var(--hair);padding:10px 0}
+.brief:first-of-type{border-top:0}
+.brief h3{font-size:17px}
+.brief p{font-size:14px;margin:4px 0 0}
+.bullets{display:flex;gap:6px;align-items:center;margin:4px 0 8px}
+.bullets img{width:18px;height:18px}
+.vote{background:var(--wash);border:1px solid var(--hair);padding:12px;margin-top:14px}
+.vote h3{font-size:19px}
+.vote p{font-size:14px;margin:6px 0 0}
+footer{border-top:1px solid var(--rule);margin-top:28px;padding-top:8px;font-family:var(--sans);font-size:11px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+@media (max-width:860px){
+  .grid,.row{grid-template-columns:minmax(0,1fr)}
+  .lead,.side{grid-column:auto}
+  .col,.row .col{border-left:0;padding:0;border-top:1px solid var(--hair);padding-top:16px;margin-top:16px}
+  .col:first-child{border-top:0;margin-top:0;padding-top:0}
+  .ear .box{display:none}
+}
+</style>
+
+<div class="page">
+  <div class="ear">
+    <span>“All the News of the Windward State”</span>
+    <span class="box"><b>Sunday Edition</b><br>Today, cloudy and cold, high 34. Tonight, flurries possible, low 24. Weather, A12.</span>
+  </div>
+
+  <img class="mast" src="../../img/masthead.png" alt="The Silverbrooks Times" width="2400" height="207">
+
+  <div class="folio">
+    <span>Vol. CXLVIII · No. 51,253</span>
+    <span>Silverbrooks, Albanardia · Sunday, December 20, 2026</span>
+    <span>$6.00</span>
+  </div>
+  <nav class="index" aria-label="Sections">
+    <a href="#front" data-p="front"><b>A</b> News</a><a href="#metro" data-p="metro"><b>B</b> Metro &amp; Transit</a><a href="#business" data-p="business"><b>C</b> Business &amp; the Port</a><a href="#sports" data-p="sports"><b>D</b> Sports</a><a href="#arts" data-p="arts"><b>E</b> Arts</a><a href="#water" data-p="water"><b>F</b> On the Water</a>
+  </nav>
+  <p style="max-width:1200px;margin:10px auto 0;padding:8px 16px;background:#f3efe6;border:1px solid #d8d2c4;font:600 13px/1.4 'Libre Franklin',system-ui,sans-serif;color:#1d1d1f">Back issue: the edition of Sunday, December 20, 2026. <a href="../../" style="color:inherit">Today's paper</a> · <a href="../" style="color:inherit">All editions</a></p>
+
+  <section class="pg" id="front" aria-label="Section A, News">
+  <div class="grid">
+    <article class="col lead">
+      <p class="kicker">City Hall</p>
+      <h1>One Memo, 208,000 Searches and Three Ways Out: The Plate Camera Vote Is Tuesday</h1><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+      <p class="deck">The Council can renew 85 cameras for three years as written, cut the deal to one year with new limits, or let the cameras go dark on January 1. A week ago nobody had asked.</p>
+      <p class="by">By the Times City Hall Desk</p>
+
+      <figure>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--hair);border:1px solid var(--hair)">
+          <div style="background:var(--wash);padding:14px"><div style="font-family:var(--display);font-size:40px;line-height:1">85</div><p style="font-family:var(--sans);font-size:12.5px;margin:6px 0 0">license plate cameras on city streets, all due to stop recording January 1 without a deal</p></div>
+          <div style="background:var(--wash);padding:14px"><div style="font-family:var(--display);font-size:40px;line-height:1">208K</div><p style="font-family:var(--sans);font-size:12.5px;margin:6px 0 0">searches by outside departments, January through November, against 41,000 by local officers</p></div>
+          <div style="background:var(--wash);padding:14px"><div style="font-family:var(--display);font-size:40px;line-height:1">14</div><p style="font-family:var(--sans);font-size:12.5px;margin:6px 0 0">days of storage under the chief's Friday order, down from 30</p></div>
+          <div style="background:var(--wash);padding:14px"><div style="font-family:var(--display);font-size:40px;line-height:1">312</div><p style="font-family:var(--sans);font-size:12.5px;margin:6px 0 0">stolen cars police say were recovered this year with help from plate data</p></div>
+        </div>
+        <figcaption>Council meeting: Tuesday, December 22, 5 p.m., Council Chamber. Speaker sign-up from 4:15 p.m. in the lobby. Current contract ends December 31.</figcaption>
+      </figure>
+
+      <div class="cols2">
+          <p>Ten days ago, a $765,000 contract for license plate cameras was item 31 on a consent calendar. On Tuesday it will be the main event of the City Council's last meeting of the year. The meeting starts at 5 p.m. Speaker sign-up opens at 4:15 p.m. in the lobby.</p>
+          <p>The facts have moved fast. On Wednesday, the Times reported that police departments outside Silverbrooks searched the city's plate data about 208,000 times from January through November. Local officers searched it about 41,000 times. On Friday afternoon, the police chief signed an order that ends access for departments outside Albanardia, cuts how long records are kept from 30 days to 14, and requires a case or incident number on every local search.</p>
+          <p>That leaves the Council with three real choices. The first is the staff proposal: three years with Flock Safety at $765,000, with the chief's order as the only new limit. Police and the officers' union back it. They point to 312 stolen cars recovered this year with help from shared plate data, and say 14 days is already short for some cases.</p>
+          <p>The second is a shorter, tighter deal. The council member who pulled the item off the consent calendar wants the chief's limits written into the contract, plus an audit the public can read. The Times Editorial Board argued this morning for one year, about $255,000, with seven-day storage and a public audit every quarter. A one-year term would need an amendment on the floor and four of seven votes.</p>
+          <p>The third is to vote no or delay. The current contract ends December 31, so the cameras would stop recording on January 1. Civil liberties groups and Teresa Vance, in this paper, have argued for that. Some of the people who agree with them about privacy do not want to lose the cameras for a month to make the point.</p>
+          <p>By Friday, the City Clerk had more than 300 written comments on the item, up from fewer than ten a week earlier. The Clerk expects the lobby to fill, and the Council Chamber's overflow room will be open. The meeting will be streamed on the city's website.</p>
+      </div>
+    </article>
+
+    <aside class="col side">
+      <div class="story">
+        <p class="kicker">Streets</p>
+        <h3>The State Has No Snow Test for Driverless Cars. It Told the City Council So to Its Face.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Wednesday, December 16, 2026</p><!--/alb-pub-->
+        <p>Companies certify their own cars for winter. The committee's letter to the State, with winter test results and wheelchair access on the list, comes back January 19. Two members want to add a request to hold permits.</p>
+        <p class="jump"><a href="#metro">B1</a></p>
+      </div>
+      <div class="story">
+        <p class="kicker">Old Mill</p>
+        <h3>The Water Is Back. Harbor Ave Stays Closed Through New Year's.</h3>
+        <p>The last boil advisory near the break ended Saturday. Crews are still replacing a stretch of the 1929 main. Damage claims go to the City Clerk. Walt Brennan's case for paying to fix the rest now is on C1.</p>
+      </div>
+      <div class="vote">
+        <p class="kicker">Coming Up</p>
+        <h3>A 29-Vote Recount Goes to the State Board Tuesday</h3>
+        <p>The hand count in Thompson County is done. Before it certifies the State House result, the State Board of Elections hears the runner-up's challenge to 112 mail ballots rejected in November.</p>
+      </div>
+      <div class="ad" aria-label="Advertisement">
+        <div class="tag">Advertisement</div>
+        <div class="ad-k">
+          <div class="l">
+            <img src="../../img/kwaani_logo.png" alt="Kwáani Airlines">
+            <b>Longest night? Not where we're going.</b>
+            <span>Twice daily nonstop from SBX. A few seats left on December 25.</span>
+          </div>
+          <div class="r" role="img" aria-label="Palm trees and turquoise water at Kainua-Hilo Beach"></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="row">
+    <section class="col">
+      <p class="kicker">Editorial</p>
+      <div class="brief">
+        <h3>Renew the Plate Cameras for One Year, Not Three. Put the Chief's Rules in the Contract First.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+        <p>Going dark would punish car owners for City Hall's sloppiness. Three years with the old settings would reward it. Approve one year, write in the limits, and make police show their work next December. <i>The Times Editorial Board</i></p>
+      </div>
+      <div class="brief">
+        <h3>Letters: Keep the Plate Cameras, Shut Them Off, and What Old Mill Learned From Three Days of Bottled Water</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Friday, December 18, 2026</p><!--/alb-pub-->
+        <p>A nurse whose stolen car was found in two days, a software engineer who wants the settings changed before the vote, and a tenant tired of hearing about 2031. Write to us before Tuesday.</p>
+      </div>
+      <div class="ad" aria-label="Advertisement">
+        <div class="tag">Advertisement</div>
+        <div class="ad-l">
+          <div>
+            <img class="logo" src="../../img/larssen.png" alt="Larssen">
+            <b>Last call for the tree.<br><i>Sailing by April.</i></b>
+          </div>
+          <div class="boats"><img src="../../img/larssen_sk400.png" alt="SK400"><img src="../../img/larssen_pulse.png" alt="Pulse XL"><img src="../../img/larssen_bauer.png" alt="Bauer"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="col">
+      <p class="kicker">Arts</p>
+      <div class="arts">
+        <img src="../../img/ballet.png" alt="Silverbrooks Ballet">
+        <div>
+          <h3>Lantern Night Closes Tonight After Selling Out Every Weekend. Resale Tickets Hit $90, and the Garden Says Never Again.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+          <p style="font-size:14px;margin:6px 0 0">About 118,000 people came. Next year, names on tickets. Story on E1.</p>
+        </div>
+      </div>
+      <div class="brief" style="border-top:1px solid var(--hair);margin-top:12px">
+        <h3>Down a Goal With 58 Seconds Left, the Voyageurs Won in Overtime. They Go Into the Break Tied for First.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+        <p>A 4-3 win on the road. The league reviews a late hit Monday. D1.</p>
+      </div>
+      <div class="brief">
+        <h3>On the Water</h3>
+        <p>The breakwater fleet races day seven today, the last before Christmas. F1.</p>
+      </div>
+    </section>
+
+    <section class="col">
+      <p class="kicker">Weather</p>
+      <div class="wx">
+        <div class="t">34°</div>
+        <p>Cloudy and cold, with a brisk north wind. Tonight, flurries possible, low 24. Monday, the solstice, partly sunny, high 33, sunset 4:40 p.m. Wednesday, rain and snow mixed, high 38. Christmas Day looks dry and cold, high 31.</p>
+      </div>
+      <p class="kicker" style="margin-top:16px">SBTransit Today</p>
+      <ul class="facts">
+        <li><span><img src="../../img/train.png" alt="" style="width:14px;vertical-align:-2px"> SBTrain A–E</span><b>Sunday schedule</b></li>
+        <li><span><img src="../../img/train.png" alt="" style="width:14px;vertical-align:-2px"> D Line to SBX</span><b>Longer trains through Jan 4</b></li>
+        <li><span><img src="../../img/metro.png" alt="" style="width:14px;vertical-align:-2px"> SBMetro</span><b>Harbor Ave detour in Old Mill</b></li>
+        <li><span><img src="../../img/albx.png" alt="" style="width:14px;vertical-align:-2px"> ALBExpress</span><b>Wed sold out, extra train added</b></li>
+        <li><span>SBFerry F1 to Villas</span><b>On time</b></li>
+      </ul>
+    </section>
+  </div>
+
+  </section>
+  <!-- ============ B: METRO & TRANSIT ============ -->
+  <section class="pg" id="metro" aria-label="Section B, Metro and Transit" hidden>
+    <div class="sechead"><span class="L">B</span><h2>Metro &amp; Transit</h2><span>Section B · Pages 1–8</span></div>
+    <div class="g2">
+      <article class="col">
+        <p class="kicker">Transit</p>
+        <h1 style="font-size:clamp(28px,3.6vw,40px)">Every Train Out Wednesday Sold Out. NETA Found One More, and Riders Want to Know Why It Took a Week.</h1><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+        <p class="deck">A late-evening extra to Albanardia City goes on sale Monday morning, with standing room on the short run. SBTransit, meanwhile, switches to holiday schedules on Thursday and Friday.</p>
+        <p class="by">By the Times Metro Desk</p>
+        <div class="cols2">
+          <p>NETA will run one extra ALBExpress train out of Silverbrooks on Wednesday, December 23, the day every scheduled departure sold out. The train leaves Central Station at 9:40 p.m. for Albanardia City and goes on sale at 8 a.m. Monday. NETA is borrowing four coaches from a freight railroad's passenger pool and pulling a crew from its maintenance roster to run it.</p>
+          <p>For the first time, NETA will also sell standing room on Wednesday's Albanardia City trains, about 40 places per train at a lower fare. The ride is about 50 minutes. The agency said it would not sell standing room on longer runs.</p>
+          <p>The extra train came a day after The Commute asked in Saturday's paper why NETA was bragging about a sellout. Riders who wrote to the agency had the same question. A NETA spokesperson said the coaches only became available on Friday, and that the agency has asked the Legislature for money to lease cars for both holiday weeks next year. It did not say how much.</p>
+          <p>Closer to home, SBTransit runs a Saturday schedule on Thursday, December 24, with last trains about an hour earlier than usual. Friday, December 25, runs on a Sunday schedule. The D Line to SBX keeps its longer trains through January 4. SBMetro buses that use Harbor Ave in Old Mill stay on a detour through New Year's while crews finish work on the broken water main.</p>
+        </div>
+        <div class="pq">One extra train, four borrowed coaches and standing room for the first time. It goes on sale at 8 a.m. Monday.</div>
+        <h3>The week ahead</h3>
+        <div class="tblwrap"><table class="tt">
+          <thead><tr><th>Day</th><th>What</th><th>Where</th></tr></thead>
+          <tbody>
+            <tr><td>Mon, Dec 21</td><td>Winter solstice; schools start winter break</td><td>Citywide</td></tr>
+            <tr><td>Mon, Dec 21</td><td>Extra ALBExpress train on sale, 8 a.m.</td><td>NETA website and Central Station</td></tr>
+            <tr><td>Tue, Dec 22</td><td>Plate camera debate and vote, 5 p.m.</td><td>City Hall</td></tr>
+            <tr><td>Tue, Dec 22</td><td>State Board hears mail ballot challenge</td><td>Albanardia City</td></tr>
+            <tr><td>Thu, Dec 24</td><td>SBTransit on Saturday schedule, early last trains</td><td>All lines</td></tr>
+            <tr><td>Fri, Dec 25</td><td>SBTransit on Sunday schedule</td><td>All lines</td></tr>
+            <tr><td>Sun, Dec 27</td><td>Four-hour Sunday gate begins, 8 a.m. to noon</td><td>Port of Silverbrooks</td></tr>
+          </tbody>
+        </table></div>
+      </article>
+      <aside class="col">
+        <div class="story">
+          <p class="kicker">Streets</p>
+          <h3>The State Has No Snow Test for Driverless Cars. It Told the City Council So to Its Face.</h3>
+          <div class="bullets"><img src="../../img/metro.png" alt=""></div>
+          <p>About 300 transit workers rallied outside. Inside, riders who use wheelchairs asked why nobody rallies over broken bus ramps. SBTransit said it has no money to study what robotaxis would do to ridership.</p>
+        </div>
+        <div class="story">
+          <p class="kicker">Old Mill</p>
+          <h3>Harbor Ave Detour Runs Into January</h3>
+          <p>SBMetro buses use Bellingham Ave between the Old Mill Community Center and the C Line station until the street reopens. Stops on Harbor Ave are closed. Allow ten extra minutes at rush hour.</p>
+        </div>
+        <div class="story">
+          <p class="kicker">Ferries</p>
+          <h3>Eleven Days Left to Save the Early Island Boat</h3>
+          <div class="bullets"><img src="../../img/ferry.png" alt=""></div>
+          <p>Comments on the State's draft 2027 ferry schedule are due December 31. Islanders want the 7:15 a.m. weekday boat to Hamilton Island kept on school days in the spring.</p>
+        </div>
+      </aside>
+    </div>
+    <div class="row">
+      <div class="col"><div class="brief"><p class="kicker">The Commute</p><h3>A Sold-Out Train Is Not a Success Story. It Is a Shortage With a Press Release.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Saturday, December 19, 2026</p><!--/alb-pub--><p>June Okafor said Saturday that every rider who could not get a seat is next year's lost rider. NETA found one more train by Sunday. She wants the price of the rest sent to the Legislature in January.</p></div></div>
+      <div class="col"><div class="brief"><h3>D Line After Midnight? Not This Year.</h3><p>Readers asked for later trains to SBX on peak days. SBTransit says track work is booked in the overnight window through March, so the last D Line train stays just after midnight.</p></div></div>
+      <div class="col"><div class="brief"><h3>Snow Rules, Round One</h3><p>Rain and snow mixed is possible Wednesday. No snow emergency has been called yet this season. Check the city's alert map before you park on a marked route.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============ C: BUSINESS & THE PORT ============ -->
+  <section class="pg" id="business" aria-label="Section C, Business and the Port" hidden>
+    <div class="sechead"><span class="L">C</span><h2>Business &amp; the Port</h2><span>Section C · Pages 1–6</span></div>
+    <div class="g3">
+      <article class="col" style="grid-column:span 2">
+        <p class="kicker">The Port</p>
+        <h1 style="font-size:clamp(28px,3.6vw,40px)">Today Is the Last Eight-Hour Sunday at Samolette. The Union Filed Its Grievance. The Truckers Still Want Noon Moved.</h1><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+        <p class="deck">The four-hour Sunday gate starts next week and runs through February. Both sides are already arguing about March.</p>
+        <p class="by">By the Times Business Desk</p>
+        <div class="cols2">
+          <p>The Samolette terminal gates open at 7 a.m. today for the last full Sunday shift of the winter. Starting next Sunday, December 27, the Port of Silverbrooks will run the Sunday gate from 8 a.m. to noon through February 28.</p>
+          <p>The union that represents crane and yard workers filed its grievance on Thursday. It says the port agreed in writing this fall to keep Sunday staffing in place until the winter counts were in, and broke that promise when it cut the shift. The port says the agreement covered staffing levels, not hours, and that it will answer the grievance on the contract's schedule. The first step is a meeting in January. Casual workers have lost shifts since mid-November, and the Sunday shift pays the most.</p>
+          <p>The trucking companies that asked for a shorter gate are mostly satisfied, with one complaint. Drivers coming back from inland runs on Sunday morning say noon is too early, and two trucking groups asked the port again this week for 9 a.m. to 1 p.m. The port said it will keep 8 to noon for now, because more than two thirds of recent Sunday trucks came through before noon.</p>
+          <p>The port will look at the Sunday gate again after the February count, in early March. December figures are due in early January. Shippers expect another soft month after retailers brought in holiday stock early to get ahead of higher import costs.</p>
+        </div>
+        <div class="pq">The union says the port promised to wait. The port says it promised staff, not hours. A grievance meeting in January decides who read the paper right.</div>
+      </article>
+      <aside class="col">
+        <p class="kicker">The Port</p>
+        <h3>Containers at Samolette</h3>
+        <a href="../../../../portofsilverbrooks/"><img src="../../img/port_sb.png" alt="Port of Silverbrooks" style="width:100%;max-width:240px;margin:8px 0;background:#fff;padding:6px 8px;border-radius:6px"></a>
+        <div class="tblwrap"><table class="tt">
+          <thead><tr><th>Month</th><th class="n">Containers</th></tr></thead>
+          <tbody>
+            <tr><td>August</td><td class="n">38,215</td></tr>
+            <tr><td>September</td><td class="n">39,402</td></tr>
+            <tr><td><b>October</b></td><td class="n"><b>41,067</b></td></tr>
+            <tr><td>November</td><td class="n">about 34,500</td></tr>
+          </tbody>
+        </table></div>
+        <p style="font-size:14px">Sunday gate: 7 a.m. to 3 p.m. today, then 8 a.m. to noon from December 27 through February 28.</p>
+        <div class="adbox" aria-label="Advertisement"><div class="tag">Advertisement</div><div class="in"><img src="../../img/apa_plane.png" alt="Asia Pacific Airlines 787"><b>Asia Pacific Airlines</b><small>Ring in 2027 somewhere warm. Fly from SBX Concourse X.</small></div></div>
+      </aside>
+    </div>
+    <div class="row">
+      <div class="col"><div class="brief"><p class="kicker">Main Street Money</p><h3>Three Dollars a Year Fixes the Harbor Ave Pipe. Stop Waiting for a Data Center to Buy It.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Wednesday, December 16, 2026</p><!--/alb-pub--><p>Walt Brennan did the math: $11 million over 30 years is less than $3 a year per water account. He wants the utility to publish every main laid before 1940 and start digging on Harbor Ave when the ground thaws.</p></div></div>
+      <div class="col"><div class="brief"><h3>Fewer People Are Flying Home This Christmas. The Ones Who Do Are Paying $1,000.</h3><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Friday, December 18, 2026</p><!--/alb-pub--><p>AAA sees the first holiday travel dip since 2008, outside 2020. Trains and buses are the only part of the forecast going up. SBX had its two busiest days of the season anyway.</p></div></div>
+      <div class="col"><div class="brief"><h3>Larssen's Optimist Deadline Is January 8</h3><p>Programs that order by then get spring boats by mid-April. The boat works closes for the holidays from December 24 and reopens January 4.</p></div><img src="../../img/larssen.png" alt="Larssen" style="width:120px;max-width:100%;margin-top:6px"></div>
+    </div>
+  </section>
+
+  <!-- ============ D: SPORTS ============ -->
+  <section class="pg" id="sports" aria-label="Section D, Sports" hidden>
+    <div class="sechead"><span class="L">D</span><h2>Sports</h2><span>Section D · Pages 1–8</span></div>
+    <div class="g3">
+      <article class="col" style="grid-column:span 2">
+        <p class="kicker">Hockey</p>
+        <h1 style="font-size:clamp(28px,3.6vw,40px)">The Voyageurs Are Tied for First. Monday's Hearing Decides Who Plays Defense When They Get Back.</h1><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+        <p class="deck">The league reviews Saturday's hit along the boards. A suspension of more than one game would keep a top-four defenseman out of the December 27 home game and into the new year.</p>
+        <p class="by">By the Times Sports Desk</p>
+        <div class="cols2">
+          <p>The Voyageurs earned the best Christmas they have had in three seasons on Saturday night. They tied the division rival 3-3 with 58 seconds left, won 4-3 in overtime, and left the building tied for first place. The rival holds the tiebreaker for now on regulation wins.</p>
+          <p>Now they wait on a phone call. The league's player safety department holds a hearing Monday on the third-period hit that drew a Voyageurs defenseman a five-minute major and a game misconduct. The rival forward who took the hit left the game and did not return. His team has not said how badly he was hurt.</p>
+          <p>The two coaches saw two different hits. The Voyageurs head coach called it shoulder to chest and said the forward turned at the last second. The rival's coach called it late and high. The league can suspend a player for up to five games after a phone hearing. Anything more requires an in-person hearing, and the league has not asked for one.</p>
+          <p>The math is simple. The league is off until December 26. A one-game ban costs the Voyageurs only the home game on Sunday, December 27, at 5 p.m. at AmEx Garden. A longer one runs into the new year and the start of a three-game road trip. The team called up a defenseman from its farm club on Sunday morning, just in case.</p>
+          <p>Silverbrooks is 5-3 in its last eight games and 3-0 since it spent a week practicing the last ten minutes of games. Elliot Square station on the SBTrain is the closest stop to AmEx Garden, and extra trains run after the game.</p>
+        </div>
+        <div class="pq">"Shoulder to chest." "Late and high." The league picks one on Monday.</div>
+      </article>
+      <aside class="col">
+        <p class="kicker">Scoreboard</p>
+        <h3>Voyageurs · Saturday</h3>
+        <div class="score"><span>SB Voyageurs (OT)</span><b>4</b></div><div class="score"><span>Division rival</span><b>3</b></div>
+        <div class="score" style="margin-top:8px"><span>Last eight games</span><b>5-3</b></div><div class="score"><span>Division</span><b>Tied for 1st</b></div>
+        <h3 style="margin-top:14px">College basketball</h3>
+        <div class="score"><span>UA Silverbrooks</span><b>7-3</b></div><div class="score"><span>UA Waterloo</span><b>4-4</b></div>
+        <div class="score"><span>Smithsonian</span><b>1-3</b></div>
+        <h3 style="margin-top:14px">This week</h3>
+        <ul class="facts">
+          <li><span>Player safety hearing</span><b>Mon, Dec 21</b></li>
+          <li><span>Mets at Hallström Arena</span><b>Tue · 7 p.m.</b></li>
+          <li><span>Frostbite racing</span><b>Today · 11 a.m.</b></li>
+          <li><span>Voyageurs home</span><b>Sun, Dec 27 · 5 p.m.</b></li>
+        </ul>
+      </aside>
+    </div>
+    <div class="row">
+      <div class="col"><div class="brief"><p class="kicker">Rink Side</p><h3>I Said Ask Me After Saturday. Fine. They Are For Real. The Hit Was Still Dumb.</h3><p>Eli Marchetti admits a comeback on the road with the goalie pulled is the real thing. He also says a five-minute major in a one-goal game against the team you are chasing is how you give Christmas back.</p></div></div>
+      <div class="col"><div class="brief"><h3>Mets Return From Finals Tuesday</h3><p>UA Silverbrooks, 7-3 after its overtime rally, hosts a nonconference game at Hallström Arena at 7 p.m. Tuesday. It is the last game before the conference opener in January.</p></div></div>
+      <div class="col"><div class="brief"><h3>UA Foxford Hockey Rents a City Rink for January</h3><p>The Eagles' own rink is now set for February. Until then the club team plays Saturday nights at a city rink 20 minutes from campus, with a free bus for fans.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============ E: ARTS ============ -->
+  <section class="pg" id="arts" aria-label="Section E, Arts" hidden>
+    <div class="sechead"><span class="L">E</span><h2>Arts</h2><span>Section E · Pages 1–6</span></div>
+    <div class="g3">
+      <article class="col" style="grid-column:span 2">
+        <p class="kicker">Holidays</p>
+        <h1 style="font-size:clamp(28px,3.6vw,40px)">Lantern Night Closes Tonight After Selling Out Every Weekend. Resale Tickets Hit $90, and the Garden Says Never Again.</h1>
+        <p class="deck">Timed entries that cost $18 at the gate were listed for five times that on resale sites. Next year the Lantern Garden plans names on tickets and a cap on resale prices.</p>
+        <p class="by">By the Times Arts Desk</p>
+        <figure><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--wash);border:1px solid var(--hair);padding:14px">
+          <img src="../../img/alexandria_hall.png" alt="Alexandria Hall" style="width:220px;max-width:100%">
+          <img src="../../img/ballet.png" alt="Silverbrooks Ballet" style="width:96px;max-width:100%">
+        </div><figcaption>The Silverbrooks Ballet's Nutcracker closes its run at Alexandria Hall this afternoon. Lantern Night closes tonight.</figcaption></figure>
+        <div class="cols2">
+          <p>Lantern Night in the Lantern Garden ends its run tonight. Every weekend entry this season sold out, and so did most weeknights in the last two weeks. The garden says about 118,000 people walked through, its biggest year.</p>
+          <p>Not everyone paid the gate price. Timed weekend entries cost $18 for adults. On resale sites, tickets for this weekend were listed for $60 to $90 each, and the garden says it turned away more than 200 people at the gate with tickets that had already been scanned. Some had paid strangers for screenshots.</p>
+          <p>The garden plans to change how it sells tickets next year. Weekend entries will carry the buyer's name, resale will go through the garden's own site, and resale prices will be capped at face value plus a small fee. Ticket resale companies have fought caps like that in several states, saying they hurt buyers who need to sell. The garden says its buyers got hurt this year without one.</p>
+          <p>If you missed it, you are not out of free light. The holiday market and rink in Elliot Square stay open daily through the new year. Monday, December 21, is the winter solstice, the longest night of the year, and the first day of winter break for Silverbrooks schools. Sunset is at about 4:40 p.m.</p>
+        </div>
+        <div class="pq">An $18 ticket, a $90 screenshot and a scanner that said no.</div>
+      </article>
+      <aside class="col">
+        <p class="kicker">This Week</p>
+        <div class="tblwrap"><table class="tt">
+          <thead><tr><th>When</th><th>What</th></tr></thead>
+          <tbody>
+            <tr><td>Sun, Dec 20</td><td>Last Nutcracker matinee · Alexandria Hall</td></tr>
+            <tr><td>Sun, Dec 20</td><td>Lantern Night closes · Lantern Garden</td></tr>
+            <tr><td>Mon, Dec 21</td><td>Solstice, the longest night · sunset 4:40 p.m.</td></tr>
+            <tr><td>Thu, Dec 24</td><td>Libraries close early · closed Christmas Day</td></tr>
+            <tr><td>Daily</td><td>Holiday market and rink · Elliot Square</td></tr>
+          </tbody>
+        </table></div>
+        <div class="adbox" aria-label="Advertisement"><div class="tag">Advertisement</div><div class="in"><img src="../../img/rutherford_lib.png" alt="Rutherford Public Library" style="width:220px"><b>The longest night deserves a long book</b><small>Free cards for Albanardia residents · Holiday hours online</small></div></div>
+      </aside>
+    </div>
+    <div class="row">
+      <div class="col"><div class="brief"><p class="kicker">Brooker at Large</p><h3>Switch Off the AI Detector. A Tool That Cries Wolf Nine Times in 23 Does Not Belong in a Dean's Office.</h3><p>Teresa Vance says UA Albanardia City's pilot flagged 187 papers and sent 23 to review, and nine fell apart within days. A professor who defends it in University News is welcome to answer here.</p></div></div>
+      <div class="col"><div class="brief"><h3>Food for Fines Breaks Its Record</h3><p>Library patrons brought in more than 12,000 cans and boxes, the most ever. Pantries say the January shortfall is smaller than they feared.</p></div></div>
+      <div class="col"><div class="brief"><h3>Schools Close Their AI Comment Window</h3><p>The district got about 4,600 comments on its draft AI rules. Families like the rule that students explain their work out loud. Many teachers say they do not have time to do it.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============ F: ON THE WATER ============ -->
+  <section class="pg" id="water" aria-label="Section F, On the Water" hidden>
+    <div class="sechead"><span class="L">F</span><h2>On the Water</h2><span>Section F · Pages 1–4</span></div>
+    <div class="g3">
+      <article class="col" style="grid-column:span 2">
+        <p class="kicker">Frostbite</p>
+        <h1 style="font-size:clamp(28px,3.6vw,40px)">One Last Race Before Christmas Today. On Shore, a Best-Five Compromise Is Hunting for Two Votes.</h1><!--alb-pub--><p class="alb-pub" style="font:600 11.5px/1.4 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#6b6b70;margin:4px 0 8px">Published Sunday, December 20, 2026</p><!--/alb-pub-->
+        <p class="deck">The breakwater fleet sails day seven at 11 a.m. Ten winter series open in January, and the circuit's club trophy vote on January 16 is closer than it looked a week ago.</p>
+        <p class="by">By the Times Waterfront Desk</p>
+        <div class="cols2">
+          <p>The breakwater frostbite fleet sails its seventh Sunday today, the last before Christmas. The first warning signal is at 11 a.m. The forecast calls for a north wind of 8 to 14 knots, air in the low 30s and water near 45 degrees. Drysuits or wetsuits are required, and race officers say they will not start in gusts over 20.</p>
+          <p>Then the harbor takes two weeks off before winter racing gets bigger. At least ten club series open between January 9 and January 17, from the Capital series in Albanardia City to the Polar Bear series at Silverbrooks Yacht Club and the Larssen Winter Series for Bauers and JR500s. Silverbrooks Yacht Club has already capped its J/70 fleet at 20.</p>
+          <p>The bigger fight is on land. The circuit's member clubs vote January 16 on how to score next year's club team trophy. Ten clubs now back counting each club's best three boats at each event. A change needs nine of 13 votes. The two biggest clubs, Albanardia City and Silverbrooks, first wanted two separate trophies. This week they switched to a best-five plan, which would reward clubs that send bigger teams, and say they need only two clubs to come over.</p>
+          <p>Smaller clubs are not convinced. Several have said privately that they cannot fill five boats at an away event in May. The circuit says amendments are allowed from the floor, so the plan that wins in January may not be either one on paper today.</p>
+        </div>
+        <h3>Winter series openers</h3>
+        <div class="tblwrap"><table class="tt">
+          <thead><tr><th>Series</th><th>Fleets</th><th class="n">Opens</th></tr></thead>
+          <tbody>
+            <tr><td>Capital Frostbite Series</td><td>J/70, ILCA, RS Aero</td><td class="n">Sat, Jan 9</td></tr>
+            <tr><td>Polar Bear Frostbite Series</td><td>J/70, ILCA</td><td class="n">Sun, Jan 10</td></tr>
+            <tr><td>Whilliker Frostbites</td><td>ILCA, RS Aero, Snipe</td><td class="n">Sun, Jan 10</td></tr>
+            <tr><td>Farsgod Point Frostbite Series</td><td>J/80, MC24</td><td class="n">Sun, Jan 10</td></tr>
+            <tr><td>Waterloo, Bennett Marina, Stepford Inlet</td><td>Club fleets</td><td class="n">Sun, Jan 10</td></tr>
+            <tr><td>Wellington River Ice Breaker</td><td>One race, open</td><td class="n">Sat, Jan 16</td></tr>
+            <tr><td>Larssen Winter Series</td><td>Bauer, JR500</td><td class="n">Sun, Jan 17</td></tr>
+          </tbody>
+        </table></div>
+      </article>
+      <aside class="col">
+        <p class="kicker">Tides · Silverbrooks Harbor</p>
+        <div class="tblwrap"><table class="tt">
+          <thead><tr><th>Sunday</th><th class="n">Time</th><th class="n">Feet</th></tr></thead>
+          <tbody>
+            <tr><td>Low</td><td class="n">3:02 a.m.</td><td class="n">0.4</td></tr>
+            <tr><td>High</td><td class="n">9:18 a.m.</td><td class="n">4.4</td></tr>
+            <tr><td>Low</td><td class="n">3:37 p.m.</td><td class="n">0.1</td></tr>
+            <tr><td>High</td><td class="n">9:49 p.m.</td><td class="n">4.0</td></tr>
+          </tbody>
+        </table></div>
+        <p class="kicker" style="margin-top:14px">SBFerry</p>
+        <div class="bullets"><img src="../../img/ferry.png" alt=""></div>
+        <ul class="facts">
+          <li><span>F1 Ferry Terminal – Villas, NJ</span><b>On time</b></li>
+          <li><span>Cape May – New Brolin</span><b>On time</b></li>
+          <li><span>Rutherford – Fort Norris</span><b>Holiday schedule Dec 24–25</b></li>
+        </ul>
+      </aside>
+    </div>
+    <div class="row">
+      <div class="col"><div class="brief"><p class="kicker">Open Water</p><h3>Best Five Is a Big-Club Trophy With a Small-Club Sticker on It</h3><p>Sam Ostrander says a club that cannot fill five boats at an away regatta in May would lose before the first gun. Best three rewards the clubs that sail well, not the ones with the biggest parking lots.</p></div></div>
+      <div class="col"><div class="brief"><h3>NESF Club Grants Close February 1</h3><p>Clubs and sailing centers can apply for up to $8,000 for safety boats, radios and junior gear. Programs that bring in new sailors get priority.</p></div></div>
+      <div class="col"><div class="brief"><h3>Island Ferry Comments Due December 31</h3><p>Last spring, 27 of 48 island junior sailors rode the 7:15 a.m. boat the draft schedule would cut from April through June. Write to the State before New Year's Eve.</p></div><img src="../../img/ferry.png" alt="SBFerry" style="width:60px;max-width:100%;margin-top:6px"></div>
+    </div>
+  </section>
+<script>
+(()=>{const P=['front','metro','business','sports','arts','water'];
+ const show=()=>{let id=(location.hash||'#front').slice(1);if(!P.includes(id))id='front';
+  P.forEach(p=>{const s=document.getElementById(p);if(s)s.hidden=p!==id;});
+  document.querySelectorAll('.index a').forEach(a=>a.classList.toggle('on',a.dataset.p===id));
+  const i=P.indexOf(id),pv=document.getElementById('prevp'),nx=document.getElementById('nextp');
+  pv.href='#'+P[Math.max(0,i-1)];pv.style.visibility=i?'visible':'hidden';nx.href='#'+P[Math.min(P.length-1,i+1)];nx.style.visibility=i<P.length-1?'visible':'hidden';
+  document.getElementById('pnum').textContent='Section '+'ABCDEF'[i]+' · '+(i+1)+' of '+P.length;};
+ addEventListener('hashchange',()=>{show();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});if(document.readyState==='loading')addEventListener('DOMContentLoaded',show);else show();})();
+</script>
+
+  <nav class="pager" aria-label="Page turn"><a id="prevp" href="#front">‹ Previous section</a><span id="pnum">Page 1 of 6</span><a id="nextp" href="#metro">Next section ›</a></nav>
+  <footer>
+    <span>© 2026 The Silverbrooks Times Company · 1 Times Square, Silverbrooks, AB</span>
+    <span>Home delivery: call (302) 555-0142</span>
+  </footer>
+</div>
+<!--app-shell--><script src="../../../../app/app.js" data-home="float"></script><!--/app-shell-->
+</body></html>
